@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evergreen Thorn Guild · About</title>
+  <!-- premium typography: inter & fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f7f3ec;
+      font-family: 'Inter', sans-serif;
+      color: #1e1b18;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* ----- navigation (same as main) ----- */
+    .nav-ribbon {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0 12px;
+      border-bottom: 2px solid #2f3e2b;
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.9rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #1f3b1a;
+    }
+    .logo-icon {
+      background: #2f3e2b;
+      color: #e6dccb;
+      width: 44px;
+      height: 44px;
+      border-radius: 60% 40% 40% 60% / 50% 40% 60% 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transform: rotate(6deg);
+      box-shadow: 4px 6px 0 #b6a992;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.2px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a2a24;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: #6a7c5a; color: #0f2b0a; }
+    .nav-cta {
+      background: #1f3b1a;
+      color: #f2ede4;
+      padding: 8px 24px;
+      border-radius: 40px 12px 40px 12px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.4px;
+      transition: 0.2s;
+      border: none;
+      cursor: default;
+    }
+
+    /* ----- about page unique ----- */
+    .about-header {
+      margin: 40px 0 32px;
+      padding: 28px 32px;
+      background: #ece3d3;
+      border-radius: 120px 20px 120px 20px;
+      box-shadow: 12px 16px 0 #d2cbbc;
+    }
+    .about-header h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 3.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #182714;
+      border-left: 10px solid #2f3e2b;
+      padding-left: 28px;
+    }
+    .about-header .sub {
+      font-size: 1.2rem;
+      margin-top: 12px;
+      margin-left: 38px;
+      color: #3d3a2d;
+      font-weight: 300;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      margin: 32px 0 48px;
+    }
+    .about-main {
+      background: #e9e0d2;
+      padding: 28px 32px;
+      border-radius: 30px 80px 30px 80px;
+      box-shadow: 8px 12px 0 #b9ac98;
+    }
+    .about-main h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 2.2rem;
+      font-weight: 450;
+      border-bottom: 2px dashed #7d8f68;
+      padding-bottom: 12px;
+      margin-bottom: 22px;
+    }
+    .about-main p {
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+    .about-main .highlight {
+      background: #d4cbb8;
+      padding: 16px 24px;
+      border-radius: 100px 8px 100px 8px;
+      margin: 24px 0;
+      font-style: italic;
+      border-left: 6px solid #2f3e2b;
+    }
+
+    .about-side {
+      background: #d9d0bf;
+      padding: 24px 28px;
+      border-radius: 20px 80px 20px 80px;
+      box-shadow: -8px 12px 0 #b9ac98;
+      align-self: start;
+    }
+    .about-side h3 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.6rem;
+      font-weight: 450;
+      border-left: 6px solid #2f3e2b;
+      padding-left: 16px;
+      margin-bottom: 20px;
+    }
+    .about-side ul {
+      list-style: none;
+    }
+    .about-side li {
+      padding: 12px 0;
+      border-bottom: 1px solid #c6b8a4;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .about-side li span:first-child {
+      font-weight: 600;
+      color: #1f3b1a;
+      min-width: 70px;
+    }
+
+    .team-section {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin: 40px 0 56px;
+    }
+    .team-card {
+      background: #ece4d6;
+      padding: 20px 18px 24px;
+      border-radius: 70px 12px 70px 12px;
+      box-shadow: 6px 8px 0 #b9ac98;
+      border: 1px solid #d4c6b2;
+      transition: 0.1s;
+    }
+    .team-card:nth-child(2) {
+      background: #dccfc0;
+      border-radius: 20px 70px 20px 70px;
+      box-shadow: -6px 10px 0 #a69884;
+      transform: translateY(-6px);
+    }
+    .team-card:nth-child(3) {
+      background: #f2eadc;
+      border-radius: 30px 30px 80px 30px;
+      box-shadow: 10px -4px 0 #b6a48c;
+    }
+    .team-card h4 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 2px;
+      color: #1f2c18;
+    }
+    .team-card .role {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #4d4a38;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #baab96;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+    }
+    .team-card p {
+      font-size: 0.95rem;
+      color: #302b23;
+    }
+
+    .mission-block {
+      background: #d7cbaf;
+      padding: 28px 32px;
+      border-radius: 120px 20px 120px 20px;
+      margin: 30px 0 40px;
+      box-shadow: 12px 12px 0 #a3927a;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .mission-block h3 {
+      font-family: 'Fraunces', serif;
+      font-size: 2.2rem;
+      font-weight: 400;
+      letter-spacing: -0.3px;
+    }
+    .mission-block .pill {
+      background: #f4eee2;
+      padding: 6px 22px;
+      border-radius: 60px 8px 60px 8px;
+      font-weight: 600;
+      color: #1e2c1a;
+    }
+
+    /* footer (same) */
+    .footer-guild {
+      background: #1e2c1a;
+      color: #d8d0bd;
+      padding: 48px 0 32px;
+      border-radius: 120px 20px 0 0;
+      margin-top: 48px;
+      box-shadow: 0 -12px 0 #0b1609;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 28px;
+    }
+    .footer-grid h5 {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #5c6f4b;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      color: #d8d0bb;
+    }
+    .footer-grid a {
+      display: block;
+      color: #c6bbaa;
+      text-decoration: none;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .footer-grid a:hover { color: #f1ebda; }
+    .footer-copy {
+      border-top: 1px solid #3d4f32;
+      margin-top: 36px;
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #9b8f7a;
+    }
+
+    @media (max-width: 1000px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .team-section { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .team-section { grid-template-columns: 1fr; }
+      .about-header h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation -->
+  <nav class="nav-ribbon">
+    <div class="logo">
+      <span class="logo-icon">⫸</span> 
+      <span>Evergreen Thorn · Guild</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" style="border-bottom-color:#6a7c5a;">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <li><a href="categories.html">CATEGORIES</a></li>
+      <li><a href="disclamier.html">DISCLAMIER</a></li>
+    </ul>
+  </nav>
+
+  <!-- about header -->
+  <div class="about-header">
+    <h1>About the Guild</h1>
+    <div class="sub">Rooted in regenerative wisdom · cultivating a living legacy</div>
+  </div>
+
+  <!-- main about grid -->
+  <div class="about-grid">
+    <div class="about-main">
+      <h2>Our story</h2>
+      <p>The Evergreen Thorn Guild was born from a simple belief: that the most enduring solutions to ecological challenges lie in the intelligence of living systems. Founded in 2021 by a collective of soil ecologists, permaculture designers, and storytellers, we set out to create a journal that bridges ancient practice with modern science.</p>
+      <div class="highlight">“We don’t inherit the earth from our ancestors; we borrow it from our children. But we also borrow the soil from the fungi, the bacteria, and the roots that have stewarded it for millennia.” — Guild charter</div>
+      <p>Our editorial approach is rigorous yet poetic. We publish field-tested methods, long-form investigations, and intimate essays that honor the complexity of natural systems. Every article is reviewed by at least two practitioners who have put their hands in the earth.</p>
+      <p><strong>We are</strong> gardeners, ecologists, fermenters, seed savers, and mycelium enthusiasts. We believe in the power of perennial crops, deep mulch, and the quiet revolution of building humus.</p>
+    </div>
+    <div class="about-side">
+      <h3>Guild pillars</h3>
+      <ul>
+        <li><span>🌱</span> Regenerative agriculture</li>
+        <li><span>🍄</span> Soil food web</li>
+        <li><span>🌳</span> Perennial polycultures</li>
+        <li><span>💧</span> Water harvesting</li>
+        <li><span>📚</span> Open knowledge</li>
+        <li><span>🤝</span> Peer-to-peer mentorship</li>
+      </ul>
+      <div style="margin-top:28px; background:#c8bbaa; padding:14px 18px; border-radius:60px 8px 60px 8px;">
+        <p style="font-weight:600; font-size:0.9rem;">📬 Join our monthly newsletter</p>
+        <p style="font-size:0.9rem; margin-top:4px;">Field notes, seasonal almanac, and exclusive essays.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- team -->
+  <h2 style="font-family:'Fraunces',serif; font-size:2rem; font-weight:450; margin-bottom:8px; border-left:8px solid #2f3e2b; padding-left:20px;">Core stewards</h2>
+  <div class="team-section">
+    <div class="team-card">
+      <h4>Elara Thornwood</h4>
+      <div class="role">founding editor · ecologist</div>
+      <p>Elara’s work focuses on mycorrhizal networks and silvopasture systems. She has restored over 200 acres of degraded land in the Pacific Northwest.</p>
+    </div>
+    <div class="team-card">
+      <h4>Miles Voss</h4>
+      <div class="role">soil scientist · researcher</div>
+      <p>Miles brings 20 years of experience in tropical soil microbiology. He leads our biochar and compost tea trials.</p>
+    </div>
+    <div class="team-card">
+      <h4>Juniper Sage</h4>
+      <div class="role">designer · permaculturist</div>
+      <p>Juniper designs food forests and urban guilds. She is the author of “Edible Edges: Perennial Polycultures for Small Spaces.”</p>
+    </div>
+  </div>
+
+  <!-- mission block -->
+  <div class="mission-block">
+    <h3>⟡ 2026 mission</h3>
+    <div><span class="pill">🌍 30 new bioregional guides</span> <span class="pill" style="margin-left:12px;">📖 12 long‑form investigations</span></div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer-guild">
+    <div class="footer-grid">
+      <div>
+        <h5>Evergreen Thorn · Guild</h5>
+        <p style="font-size:0.95rem; max-width:280px;">Authority journal for regenerative gardening, soil ecology, and perennial wisdom. Est. 2021.</p>
+      </div>
+      <div><h5>Explore</h5><a href="#">Annals</a><a href="#">Field notes</a><a href="#">Archive</a><a href="#">Resources</a></div>
+      <div><h5>Info</h5><a href="#">About</a><a href="#">Authors</a><a href="#">Editorial policy</a><a href="#">FAQ</a></div>
+      <div><h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Disclaimer</a></div>
+    </div>
+    <div class="footer-copy">© 2026 Evergreen Thorn Guild · handcrafted with soil & code</div>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evergreen Thorn Guild · privacy</title>
+  <!-- premium typography: inter & fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f7f3ec;  /* warm parchment */
+      font-family: 'Inter', sans-serif;
+      color: #1e1b18;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* ----- navigation (matches the authority journal) ----- */
+    .nav-ribbon {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0 12px;
+      border-bottom: 2px solid #2f3e2b;
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.9rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #1f3b1a;
+    }
+    .logo-icon {
+      background: #2f3e2b;
+      color: #e6dccb;
+      width: 44px;
+      height: 44px;
+      border-radius: 60% 40% 40% 60% / 50% 40% 60% 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transform: rotate(6deg);
+      box-shadow: 4px 6px 0 #b6a992;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.2px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a2a24;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: #6a7c5a; color: #0f2b0a; }
+    .nav-cta {
+      background: #1f3b1a;
+      color: #f2ede4;
+      padding: 8px 24px;
+      border-radius: 40px 12px 40px 12px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.4px;
+      border: none;
+      cursor: default;
+    }
+    /* ----- privacy page specific ----- */
+    .privacy-header {
+      margin: 48px 0 32px;
+    }
+    .privacy-header h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 3.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #1f2c18;
+      border-left: 12px solid #2f3e2b;
+      padding-left: 28px;
+    }
+    .privacy-header p {
+      font-size: 1.2rem;
+      color: #3d3a2d;
+      margin: 16px 0 0 40px;
+      font-weight: 300;
+    }
+    .privacy-card {
+      background: #ece6db;
+      padding: 48px 48px 40px;
+      border-radius: 120px 20px 120px 20px;
+      box-shadow: 12px 16px 0 #d2cbbc;
+      margin-bottom: 48px;
+    }
+    .privacy-card h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      font-weight: 500;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: #1f2c18;
+      border-left: 6px solid #2f3e2b;
+      padding-left: 20px;
+    }
+    .privacy-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .privacy-card p {
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+      color: #2c2a1f;
+    }
+    .privacy-card ul {
+      margin: 16px 0 20px 28px;
+      list-style-type: '⟡ ';
+      padding-left: 8px;
+    }
+    .privacy-card ul li {
+      margin-bottom: 10px;
+      font-size: 1.02rem;
+    }
+    .privacy-card .highlight-box {
+      background: #d9d0bf;
+      padding: 20px 28px;
+      border-radius: 80px 8px 80px 8px;
+      margin: 28px 0 8px;
+      border-left: 6px solid #1f3b1a;
+    }
+    .privacy-card .highlight-box strong {
+      color: #1f3b1a;
+    }
+    .privacy-meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 2px solid #b9aa93;
+      font-size: 0.95rem;
+    }
+    .privacy-meta span {
+      background: #d9d0bf;
+      padding: 4px 18px;
+      border-radius: 60px 8px 60px 8px;
+    }
+
+    /* footer (same as original) */
+    .footer-guild {
+      background: #1e2c1a;
+      color: #d8d0bd;
+      padding: 48px 0 32px;
+      border-radius: 120px 20px 0 0;
+      margin-top: 48px;
+      box-shadow: 0 -12px 0 #0b1609;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 28px;
+    }
+    .footer-grid h5 {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #5c6f4b;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      color: #d8d0bb;
+    }
+    .footer-grid a {
+      display: block;
+      color: #c6bbaa;
+      text-decoration: none;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .footer-grid a:hover { color: #f1ebda; }
+    .footer-copy {
+      border-top: 1px solid #3d4f32;
+      margin-top: 36px;
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #9b8f7a;
+    }
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .privacy-header h1 { font-size: 2.6rem; }
+      .privacy-card { padding: 28px 18px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 500px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation (mirroring the authority journal) -->
+  <nav class="nav-ribbon">
+    <div class="logo">
+      <span class="logo-icon">⫸</span> 
+      <span>Evergreen Thorn · Guild</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="categories.html">CATEGORIES</a>
+      <a href="disclamier.html">DISCLAMIER</a>
+    </div>
+    <div class="nav-cta">⟡ guild</div>
+  </nav>
+
+  <!-- privacy header -->
+  <div class="privacy-header">
+    <h1>Privacy · data & soil stewardship</h1>
+    <p>How we tend to your information with the same care as our woodlands.  <span style="background: #d9d0bf; padding: 2px 14px; border-radius: 40px; margin-left: 12px;">🌱</span></p>
+  </div>
+
+  <!-- main privacy content -->
+  <div class="privacy-card">
+    <h2>1. Our roots: commitment to privacy</h2>
+    <p>At the Evergreen Thorn Guild, we believe that privacy is a fundamental right — as essential as clean water and healthy soil. This policy explains how we collect, use, and protect your personal data when you interact with our journal, events, and correspondence.</p>
+
+    <h2>2. Information we gather</h2>
+    <p>We collect only what is necessary to cultivate our community and provide you with meaningful content:</p>
+    <ul>
+      <li><strong>Contact details</strong> — name, email address, and postal address (when you subscribe or correspond).</li>
+      <li><strong>Reading preferences</strong> — topics you engage with, to help us tailor our field notes and announcements.</li>
+      <li><strong>Event participation</strong> — registrations for guild gatherings, workshops, or soil consultations.</li>
+      <li><strong>Technical data</strong> — anonymised IP address, browser type, and referring pages for site analytics (we use privacy-respecting tools).</li>
+    </ul>
+
+    <h2>3. How we use your data</h2>
+    <p>Your information is never sold, traded, or bartered. We use it solely to:</p>
+    <ul>
+      <li>Send you the <strong>Annals of the Thorn</strong> (our quarterly journal) and occasional guild updates.</li>
+      <li>Respond to your inquiries, membership requests, or editorial submissions.</li>
+      <li>Improve our website and content based on aggregate reading trends.</li>
+      <li>Comply with legal obligations and protect the rights of our community.</li>
+    </ul>
+
+    <div class="highlight-box">
+      <p><strong>⟡ Data minimisation</strong> — we retain your data only as long as it serves the purpose for which it was collected, or as required by law. You may request deletion at any time.</p>
+    </div>
+
+    <h2>4. Sharing with third parties</h2>
+    <p>We engage a few trusted partners to help us operate, such as our email delivery service and secure payment processor for event tickets. These parties are bound by strict data protection agreements and may only use your data for the specific services they provide.</p>
+    <p>We never share your data with advertisers, political organisations, or any entity that does not align with our ecological and ethical values.</p>
+
+    <h2>5. Your rights and choices</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+      <li><strong>Rectify</strong> — correct any inaccurate or incomplete information.</li>
+      <li><strong>Erase</strong> — ask us to delete your data, subject to legal retention requirements.</li>
+      <li><strong>Object</strong> — opt out of marketing communications at any time via the link in our emails.</li>
+    </ul>
+    <p>To exercise these rights, simply reply to any guild email or contact us at <a href="mailto:guild@evergreenthorn.org" style="color:#1f3b1a; font-weight:600;">guild@evergreenthorn.org</a>.</p>
+
+    <h2>6. Cookies and tracking</h2>
+    <p>We use minimal, essential cookies to ensure the site functions properly. We do not use tracking cookies for advertising or cross-site profiling. For more details, please see our <a href="cookies.html" style="color:#1f3b1a; font-weight:600;">Cookies Policy</a>.</p>
+
+    <h2>7. Security measures</h2>
+    <p>We protect your data with the same diligence we apply to our seed banks: encrypted connections, restricted access, and regular security reviews. While no system is completely infallible, we strive to maintain the highest standards.</p>
+
+    <div class="highlight-box">
+      <p><strong>🌿 Guild pledge</strong> — we will never use your data in ways that harm the earth or exploit our community. Transparency and trust are the roots of our work.</p>
+    </div>
+
+    <h2>8. Changes to this policy</h2>
+    <p>We may update this policy occasionally to reflect changes in our practices or legal requirements. The latest version will always be posted here, with the effective date noted below. We encourage you to review it periodically.</p>
+
+    <div class="privacy-meta">
+      <span>📅 Effective: 1 April 2026</span>
+      <span>📋 Reviewed: Quarterly by the Guild Stewards</span>
+      <span>✉️ <a href="mailto:guild@evergreenthorn.org" style="color:#1f3b1a; font-weight:500;">guild@evergreenthorn.org</a></span>
+    </div>
+  </div>
+
+  <!-- footer (exactly as the original) -->
+  <footer class="footer-guild">
+    <div class="footer-grid">
+      <div>
+        <h5>Evergreen Thorn · Guild</h5>
+        <p style="font-size:0.95rem; max-width:280px;">Authority journal for regenerative gardening, soil ecology, and perennial wisdom. Est. 2021.</p>
+      </div>
+      <div><h5>Explore</h5><a href="#">Annals</a><a href="#">Field notes</a><a href="#">Archive</a><a href="#">Resources</a></div>
+      <div><h5>Info</h5><a href="#">About</a><a href="#">Authors</a><a href="#">Editorial policy</a><a href="#">FAQ</a></div>
+      <div><h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Disclaimer</a></div>
+    </div>
+    <div class="footer-copy">© 2026 Evergreen Thorn Guild · handcrafted with soil & code</div>
+  </footer>
+</div>
+</body>
+</html>

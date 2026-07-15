@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evergreen Thorn Guild · Terms of Service</title>
+  <!-- premium typography: inter & fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f7f3ec;
+      font-family: 'Inter', sans-serif;
+      color: #1e1b18;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* ----- navigation (same as main) ----- */
+    .nav-ribbon {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0 12px;
+      border-bottom: 2px solid #2f3e2b;
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.9rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #1f3b1a;
+    }
+    .logo-icon {
+      background: #2f3e2b;
+      color: #e6dccb;
+      width: 44px;
+      height: 44px;
+      border-radius: 60% 40% 40% 60% / 50% 40% 60% 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transform: rotate(6deg);
+      box-shadow: 4px 6px 0 #b6a992;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.2px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a2a24;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: #6a7c5a; color: #0f2b0a; }
+    .nav-cta {
+      background: #1f3b1a;
+      color: #f2ede4;
+      padding: 8px 24px;
+      border-radius: 40px 12px 40px 12px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.4px;
+      transition: 0.2s;
+      border: none;
+      cursor: default;
+    }
+
+    /* ----- terms page unique ----- */
+    .terms-header {
+      margin: 40px 0 32px;
+      padding: 28px 32px;
+      background: #ece3d3;
+      border-radius: 120px 20px 120px 20px;
+      box-shadow: 12px 16px 0 #d2cbbc;
+    }
+    .terms-header h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 3.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #182714;
+      border-left: 10px solid #2f3e2b;
+      padding-left: 28px;
+    }
+    .terms-header .sub {
+      font-size: 1.2rem;
+      margin-top: 12px;
+      margin-left: 38px;
+      color: #3d3a2d;
+      font-weight: 300;
+    }
+
+    .terms-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 32px;
+      margin: 32px 0 48px;
+    }
+    .terms-main {
+      background: #e9e0d2;
+      padding: 28px 32px;
+      border-radius: 30px 80px 30px 80px;
+      box-shadow: 8px 12px 0 #b9ac98;
+    }
+    .terms-main h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 2.2rem;
+      font-weight: 450;
+      border-bottom: 2px dashed #7d8f68;
+      padding-bottom: 12px;
+      margin-bottom: 22px;
+    }
+    .terms-main h3 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.4rem;
+      font-weight: 500;
+      margin-top: 28px;
+      margin-bottom: 6px;
+      color: #1f2c18;
+    }
+    .terms-main p {
+      margin-bottom: 16px;
+      font-size: 1.02rem;
+    }
+    .terms-main ul {
+      margin: 10px 0 20px 24px;
+    }
+    .terms-main li {
+      margin-bottom: 8px;
+    }
+    .terms-main .highlight {
+      background: #d4cbb8;
+      padding: 16px 24px;
+      border-radius: 100px 8px 100px 8px;
+      margin: 24px 0;
+      font-style: italic;
+      border-left: 6px solid #2f3e2b;
+    }
+
+    .terms-side {
+      background: #d9d0bf;
+      padding: 24px 28px;
+      border-radius: 20px 80px 20px 80px;
+      box-shadow: -8px 12px 0 #b9ac98;
+      align-self: start;
+    }
+    .terms-side h3 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.6rem;
+      font-weight: 450;
+      border-left: 6px solid #2f3e2b;
+      padding-left: 16px;
+      margin-bottom: 20px;
+    }
+    .terms-side ul {
+      list-style: none;
+    }
+    .terms-side li {
+      padding: 12px 0;
+      border-bottom: 1px solid #c6b8a4;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .terms-side li span:first-child {
+      font-weight: 600;
+      color: #1f3b1a;
+      min-width: 70px;
+    }
+
+    .legal-update {
+      background: #d7cbaf;
+      padding: 28px 32px;
+      border-radius: 120px 20px 120px 20px;
+      margin: 30px 0 40px;
+      box-shadow: 12px 12px 0 #a3927a;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .legal-update h3 {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      letter-spacing: -0.3px;
+    }
+    .legal-update .pill {
+      background: #f4eee2;
+      padding: 6px 22px;
+      border-radius: 60px 8px 60px 8px;
+      font-weight: 600;
+      color: #1e2c1a;
+    }
+
+    /* footer (same) */
+    .footer-guild {
+      background: #1e2c1a;
+      color: #d8d0bd;
+      padding: 48px 0 32px;
+      border-radius: 120px 20px 0 0;
+      margin-top: 48px;
+      box-shadow: 0 -12px 0 #0b1609;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 28px;
+    }
+    .footer-grid h5 {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #5c6f4b;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      color: #d8d0bb;
+    }
+    .footer-grid a {
+      display: block;
+      color: #c6bbaa;
+      text-decoration: none;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .footer-grid a:hover { color: #f1ebda; }
+    .footer-copy {
+      border-top: 1px solid #3d4f32;
+      margin-top: 36px;
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #9b8f7a;
+    }
+
+    @media (max-width: 1000px) {
+      .terms-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .terms-header h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation -->
+  <nav class="nav-ribbon">
+    <div class="logo">
+      <span class="logo-icon">⫸</span> 
+      <span>Evergreen Thorn · Guild</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html" style="border-bottom-color:#6a7c5a;">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <li><a href="categories.html">CATEGORIES</a></li>
+      <li><a href="disclamier.html">DISCLAMIER</a></li>
+    </ul>
+  </nav>
+
+  <!-- terms header -->
+  <div class="terms-header">
+    <h1>Terms of Service</h1>
+    <div class="sub">Last updated: 15 July 2026 · governing your use of the Guild's digital commons</div>
+  </div>
+
+  <!-- main terms grid -->
+  <div class="terms-grid">
+    <div class="terms-main">
+      <h2>Our compact with you</h2>
+      <p>Welcome to the Evergreen Thorn Guild. By accessing or using our website, journal, and community resources (collectively, the “Service”), you agree to be bound by the following terms. These terms are designed to protect the integrity of our shared knowledge and the living systems we celebrate.</p>
+      
+      <h3>1. Use of content</h3>
+      <p>All original content published by the Guild — including articles, illustrations, field notes, and data visualizations — is licensed under a <strong>Creative Commons Attribution-NonCommercial 4.0 International License</strong>, unless otherwise noted. You may share and adapt the material for non-commercial purposes, provided you give appropriate credit to the Guild and its authors.</p>
+      <ul>
+        <li><strong>Attribution:</strong> Credit must include the author’s name, the title of the work, and a link to the original Guild post.</li>
+        <li><strong>Commercial use:</strong> For commercial reproduction or distribution, please contact the editorial team for explicit permission.</li>
+      </ul>
+
+      <h3>2. Community conduct</h3>
+      <p>We cultivate a respectful, evidence-based, and inclusive environment. By participating in comments, forums, or events, you agree to:</p>
+      <ul>
+        <li>Refrain from ad hominem attacks, hate speech, or deliberate misinformation.</li>
+        <li>Respect the intellectual property of others.</li>
+        <li>Share knowledge generously and acknowledge the contributions of Indigenous and traditional ecological knowledge systems.</li>
+      </ul>
+      <div class="highlight">“We hold space for disagreement, but we do not tolerate behavior that harms the community or the earth.” — Guild covenant</div>
+
+      <h3>3. Privacy & data</h3>
+      <p>Your privacy is paramount. We collect minimal data — only what is necessary to provide the Service (e.g., email for newsletter, basic analytics). We never sell or trade your personal information. For full details, see our <a href="privacy.html" style="color:#1f3b1a; font-weight:600;">Privacy Policy</a> and <a href="cookies.html" style="color:#1f3b1a; font-weight:600;">Cookies Policy</a>.</p>
+
+      <h3>4. Disclaimer</h3>
+      <p>The content provided on this site is for educational and informational purposes only. It is not a substitute for professional advice. Always consult with a qualified specialist before implementing any agricultural, ecological, or health-related practices. See our full <a href="disclamier.html" style="color:#1f3b1a; font-weight:600;">Disclaimer</a>.</p>
+
+      <h3>5. Changes to terms</h3>
+      <p>We may update these Terms from time to time. We will notify you of any material changes via a prominent notice on our homepage or by email. Your continued use of the Service constitutes acceptance of the updated terms.</p>
+    </div>
+
+    <div class="terms-side">
+      <h3>Quick links</h3>
+      <ul>
+        <li><span>📄</span> Privacy Policy</li>
+        <li><span>🍪</span> Cookies Policy</li>
+        <li><span>⚖️</span> Disclaimer</li>
+        <li><span>📧</span> Contact us</li>
+        <li><span>📚</span> Editorial policy</li>
+      </ul>
+      <div style="margin-top:28px; background:#c8bbaa; padding:14px 18px; border-radius:60px 8px 60px 8px;">
+        <p style="font-weight:600; font-size:0.9rem;">📬 Questions?</p>
+        <p style="font-size:0.9rem; margin-top:4px;">Reach out to our legal steward at <strong>legal@evergreenthorn.org</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- legal update block -->
+  <div class="legal-update">
+    <h3>⟡ 2026 · community‑first terms</h3>
+    <div><span class="pill">🌱 ratified by guild assembly</span> <span class="pill" style="margin-left:12px;">📅 effective 1 Jan 2026</span></div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer-guild">
+    <div class="footer-grid">
+      <div>
+        <h5>Evergreen Thorn · Guild</h5>
+        <p style="font-size:0.95rem; max-width:280px;">Authority journal for regenerative gardening, soil ecology, and perennial wisdom. Est. 2021.</p>
+      </div>
+      <div><h5>Explore</h5><a href="#">Annals</a><a href="#">Field notes</a><a href="#">Archive</a><a href="#">Resources</a></div>
+      <div><h5>Info</h5><a href="#">About</a><a href="#">Authors</a><a href="#">Editorial policy</a><a href="#">FAQ</a></div>
+      <div><h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Disclaimer</a></div>
+    </div>
+    <div class="footer-copy">© 2026 Evergreen Thorn Guild · handcrafted with soil & code</div>
+  </footer>
+</div>
+</body>
+</html>
